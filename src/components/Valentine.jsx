@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import confetti from "canvas-confetti";
 
 const noMessages = [
-    "Oh? 👀 You clicked No already?",
+    "Seriously? 👀 You clicked No already?",
     "Wow. Bold choice. Very bold.",
     "Are you *sure* sure? Because my heart disagrees.",
     "Babyyyy… that button is starting to look suspicious 😏",
@@ -16,7 +16,7 @@ function generateValentineMessage(name = "You") {
     const openers = [
         "I was going to write something simple, but my heart had other plans.",
         "I tried to be logical… then I thought about you.",
-        "Some questions deserve special courage."
+        "Some questions deserve special courage😊."
     ];
     const middles = [
         `Every moment with ${name} feels warmer and more real.`,
@@ -68,7 +68,7 @@ export default function Valentine() {
     const [yesScale, setYesScale] = useState(1);
     const [noStage, setNoStage] = useState(0);
 
-    const name = "BETTY";
+    const name = "My Babe";
 
     useEffect(() => {
         const canvas = canvasRef.current;
@@ -138,7 +138,7 @@ export default function Valentine() {
 
                     {step === "intro" && (
                         <div className="animate-pop">
-                            <h1 className="text-4xl font-extrabold mb-6">Hey Betty 💕</h1>
+                            <h1 className="text-4xl font-extrabold mb-6">Hi Babe 💕</h1>
                             <p className="mb-8 opacity-80">I have something important to ask you…</p>
                             <button
                                 onClick={() => setStep("question")}
@@ -240,14 +240,14 @@ export default function Valentine() {
                     {step === "celebration" && (
                         <div className="animate-pop">
                             <h2 className="text-5xl font-extrabold text-pink-600 animate-glow mb-6">
-                                JUST KIDDING😂 💖🎉
+                                WOW!💖🎉
                             </h2>
                             <p className="max-w-md mx-auto opacity-90">
                                 {generateValentineMessage(name)}
                             </p>
                             <img
                                 className="mx-auto mt-4 max-w-xs"
-                                src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif"
+                                src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGx5a282d3ZsbWhnd25tamMyb201cnUxcWt5Mzc0NGlhdzBuMGN5ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Sqfu14lSonVN219Zb6/giphy.gif"
                                 alt="Fireworks"
                             />
                         </div>
